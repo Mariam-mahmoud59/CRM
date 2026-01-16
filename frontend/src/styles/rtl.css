@@ -1,0 +1,65 @@
+/* RTL Support Styles */
+[dir="rtl"] {
+    direction: rtl;
+}
+
+[dir="rtl"] * {
+    text-align: right;
+}
+
+/* Flex Direction Reversal */
+[dir="rtl"] .flex-row {
+    flex-direction: row-reverse;
+}
+
+/* Margin and Padding Flips */
+[dir="rtl"] .ml-auto {
+    margin-left: 0;
+    margin-right: auto;
+}
+
+[dir="rtl"] .mr-auto {
+    margin-right: 0;
+    margin-left: auto;
+}
+
+/* Border Radius Flips */
+[dir="rtl"] .rounded-l {
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-right-radius: var(--radius-md);
+    border-bottom-right-radius: var(--radius-md);
+}
+
+[dir="rtl"] .rounded-r {
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    border-top-left-radius: var(--radius-md);
+    border-bottom-left-radius: var(--radius-md);
+}
+
+/* Text Alignment */
+[dir="rtl"] table th,
+[dir="rtl"] table td {
+    text-align: right;
+}
+
+/* Icon Positioning */
+[dir="rtl"] .icon-left {
+    margin-left: 0.5rem;
+    margin-right: 0;
+}
+
+[dir="rtl"] .icon-right {
+    margin-right: 0.5rem;
+    margin-left: 0;
+}
+
+/* Transform Flips for Arrows and Chevrons */
+[dir="rtl"] .arrow-right {
+    transform: scaleX(-1);
+}
+
+[dir="rtl"] .arrow-left {
+    transform: scaleX(-1);
+}
