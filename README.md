@@ -58,9 +58,19 @@ A modern, full-stack CRM application built with React, Django REST Framework, an
 *   Node.js (v18+)
 *   Python (v3.10+)
 
+### **0. Database**
+
+```bash
+docker-compose up -d
+```
+
+This starts PostgreSQL 15 on port 5432 with the `crm_db` database. Without Docker, point the `DB_*` values in `backend/.env` at any PostgreSQL instance.
+
 ### **1. Backend Setup**
 ```bash
 cd backend
+# Copy the example environment file and fill in the values
+cp .env.example .env
 # Create virtual environment
 python -m venv venv
 # Activate virtual environment
